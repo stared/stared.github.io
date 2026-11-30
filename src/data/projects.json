@@ -1,5 +1,31 @@
 [
   {
+    "id": "-10",
+    "title": "Kanly",
+    "desc": "Learn kanji as sums of their parts, e.g. 照 (illuminate) = 昭 (shining) + 灬 (fire).",
+    "href": "https://p.migdal.pl/kanly/",
+    "dateStart": "2026-11-07T00:00:00.000Z",
+    "tags": [
+      "typescript",
+      "japanese",
+      "ai"
+    ],
+    "github": "https://github.com/stared/kanly"
+  },
+  {
+    "id": "-9",
+    "title": "Balfolk Molecules",
+    "desc": "Animated diagrams of balfolk dances: Chapelloise, An Dro, Mazurka, Bourrée, and others.",
+    "href": "https://p.migdal.pl/balfolk-molecules/",
+    "dateStart": "2026-09-17T00:00:00.000Z",
+    "tags": [
+      "data viz",
+      "typescript",
+      "dance"
+    ],
+    "github": "https://github.com/stared/balfolk-molecules"
+  },
+  {
     "id": "-8",
     "title": "Warsaw Vibe Voxel",
     "desc": "Voxel art of central Warsaw, 1 m per voxel.",

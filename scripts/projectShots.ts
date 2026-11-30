@@ -53,6 +53,16 @@ export interface Shot {
 }
 
 export const SHOTS: Record<string, Shot> = {
+  kanly: {
+    image: 'https://p.migdal.pl/kanly/og.png',
+    fit: 'contain',
+    background: '#faf8f4',
+  },
+  'balfolk-molecules': {
+    image: 'https://p.migdal.pl/balfolk-molecules/social-preview.png',
+    fit: 'contain',
+    background: '#fafaf8',
+  },
   'genetic-distance-map': {
     // The map is empty until a population is picked; the site's own OG image
     // is the rendered view for "Polish" on the regional scale.
