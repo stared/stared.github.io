@@ -5,12 +5,19 @@
     "desc": "Learn kanji as sums of their parts, e.g. 照 (illuminate) = 昭 (shining) + 灬 (fire).",
     "href": "https://p.migdal.pl/kanly/",
     "dateStart": "2026-11-07T00:00:00.000Z",
+    "dateLaunch": "2026-11-29T00:00:00.000Z",
     "tags": [
       "typescript",
       "japanese",
       "ai"
     ],
-    "github": "https://github.com/stared/kanly"
+    "github": "https://github.com/stared/kanly",
+    "mentions": [
+      {
+        "text": "HN",
+        "href": "https://news.ycombinator.com/item?id=50690132"
+      }
+    ]
   },
   {
     "id": "-9",
@@ -18,6 +25,7 @@
     "desc": "Animated diagrams of balfolk dances: Chapelloise, An Dro, Mazurka, Bourrée, and others.",
     "href": "https://p.migdal.pl/balfolk-molecules/",
     "dateStart": "2026-09-17T00:00:00.000Z",
+    "dateLaunch": "2026-11-30T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -31,6 +39,7 @@
     "desc": "Voxel art of central Warsaw, 1 m per voxel.",
     "href": "https://p.migdal.pl/warsaw-vibe-voxel/",
     "dateStart": "2026-10-13T00:00:00.000Z",
+    "dateLaunch": "2026-10-23T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -51,6 +60,7 @@
     "desc": "An LLM agent benchmark on the puzzle game Baba Is You: agents rewrite the rules to win, scored on pass rate, speed and cost.",
     "href": "https://quesma.com/benchmarks/babaisbench/",
     "dateStart": "2026-06-15T00:00:00.000Z",
+    "dateLaunch": "2026-07-16T00:00:00.000Z",
     "tags": [
       "ai",
       "gamedev",
@@ -70,6 +80,7 @@
     "desc": "Pick a present-day or ancient population and see which present-day populations are genetically closest, on a map. Based on Global25 data.",
     "href": "https://p.migdal.pl/genetic-distance-map/",
     "dateStart": "2026-09-05T00:00:00.000Z",
+    "dateLaunch": "2026-09-05T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -89,6 +100,7 @@
     "desc": "Explorable etymologies of Proto-Indo-European roots.",
     "href": "https://p.migdal.pl/pie-roots/",
     "dateStart": "2026-07-16T00:00:00.000Z",
+    "dateLaunch": "2026-07-20T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -108,7 +120,7 @@
     "desc": "An explorable explanation in Proto-Indo-European etymology.",
     "href": "https://p.migdal.pl/tree-of-tree/",
     "dateStart": "2026-05-24T00:00:00.000Z",
-    "dateEnd": "2026-06-23T00:00:00.000Z",
+    "dateLaunch": "2026-06-22T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript"
@@ -127,6 +139,7 @@
     "desc": "Steam-like experience for Doom mods and WADs — browse, install, and launch with GZDoom and UZDoom source ports.",
     "href": "https://github.com/stared/rusted-doom-launcher",
     "dateStart": "2025-11-25T00:00:00.000Z",
+    "dateLaunch": "2025-12-28T00:00:00.000Z",
     "tags": [
       "gamedev",
       "rust",
@@ -146,6 +159,7 @@
     "desc": "A D3.js visualization of all unit changed, parsed with LLMs",
     "href": "https://p.migdal.pl/sc2-balance-timeline/",
     "dateStart": "2025-12-31T00:00:00.000Z",
+    "dateLaunch": "2025-12-31T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -167,6 +181,7 @@
     "desc": "Use Markdown and LaTeX to create interactive equations",
     "href": "https://p.migdal.pl/equations-explained-colorfully",
     "dateStart": "2025-11-02T00:00:00.000Z",
+    "dateLaunch": "2025-11-07T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -180,6 +195,7 @@
     "desc": "Interactive R data viz entirely in your browser - thanks to WebAssembly",
     "href": "https://quesmaorg.github.io/webr-ggplot-playground/",
     "dateStart": "2025-07-13T00:00:00.000Z",
+    "dateLaunch": "2025-09-16T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript",
@@ -194,6 +210,7 @@
     "desc": "Turn CSV, Excel, or SQL data into clean, accurate, and professional visuals instantly. Like MidJourney for charts, but accurate. With six figures, not six fingers.",
     "href": "https://charts.quesma.com",
     "dateStart": "2025-02-01T00:00:00.000Z",
+    "dateLaunch": "2025-02-01T00:00:00.000Z",
     "tags": [
       "data viz",
       "typescript"
@@ -211,7 +228,7 @@
     "desc": "No-code user interface for quantum computing, developed by Quantum Flytrap for Pasqal neutral atoms hardware.",
     "href": "https://www.pasqal.com/solutions/pulser-studio",
     "dateStart": "2022-01-01T00:00:00.000Z",
-    "dateEnd": "2023-01-06T00:00:00.000Z",
+    "dateLaunch": "2023-01-06T00:00:00.000Z",
     "tags": [
       "rust",
       "typescript",
@@ -236,7 +253,7 @@
     "desc": "An interactive simulation and visualization of quantum mechanics.",
     "href": "https://lab.quantumflytrap.com",
     "dateStart": "2019-08-26T00:00:00.000Z",
-    "dateEnd": "2022-08-29T00:00:00.000Z",
+    "dateLaunch": "2022-07-03T00:00:00.000Z",
     "tags": [
       "rust",
       "typescript",
@@ -273,7 +290,7 @@
     "desc": "Visualization of tensor diagrams - useful for quantum computing, deep learning, Markov chains. With Claudia Zendejas-Morales.",
     "href": "https://github.com/Quantum-Flytrap/tensor-diagrams",
     "dateStart": "2021-06-13T00:00:00.000Z",
-    "dateEnd": "2021-07-29T00:00:00.000Z",
+    "dateLaunch": "2021-06-18T00:00:00.000Z",
     "tags": [
       "javascript",
       "quantum",
@@ -287,7 +304,7 @@
     "desc": "TypeScript package for sparse tensor operations on complex numbers. With Philippe Cochin.",
     "href": "https://github.com/Quantum-Flytrap/quantum-tensors",
     "dateStart": "2019-09-01T00:00:00.000Z",
-    "dateEnd": "2022-05-30T00:00:00.000Z",
+    "dateLaunch": "2022-05-30T00:00:00.000Z",
     "tags": [
       "javascript",
       "quantum",
@@ -308,7 +325,7 @@
     "desc": "Coauthor. Approved by the Polish Government.",
     "href": "https://web.archive.org/web/20230606055615/https://www.gov.pl/web/govtech/polityka-rozwoju-ai-w-polsce-przyjeta-przez-rade-ministrow--co-dalej",
     "dateStart": "2019-03-01T00:00:00.000Z",
-    "dateEnd": "2020-12-28T00:00:00.000Z",
+    "dateLaunch": "2020-12-28T00:00:00.000Z",
     "tags": [
       "deep-learning"
     ],
@@ -320,7 +337,7 @@
     "desc": "A Vue-based visualization of quantum states and operations. With Klem Jankiewicz.",
     "href": "https://github.com/Quantum-Flytrap/bra-ket-vue",
     "dateStart": "2020-01-19T00:00:00.000Z",
-    "dateEnd": "2020-04-15T00:00:00.000Z",
+    "dateLaunch": "2020-04-15T00:00:00.000Z",
     "tags": [
       "javascript",
       "quantum",
@@ -340,7 +357,7 @@
     "desc": "At Centre for Quantum Technologies. A puzzle game with photons, two photons. With Klem Jankiewicz, Philippe Cochin, Chiara Decaroli et al.",
     "href": "https://github.com/Quantum-Game/quantum-game-2",
     "dateStart": "2019-08-26T00:00:00.000Z",
-    "dateEnd": "2020-10-28T00:00:00.000Z",
+    "dateLaunch": "2020-10-28T00:00:00.000Z",
     "tags": [
       "javascript",
       "quantum",
@@ -354,7 +371,7 @@
     "desc": "D3.js hierarchy visualization of the Reddit 'NSFW ImageNet'",
     "href": "https://observablehq.com/@stared/tree-of-reddit-sex-life",
     "dateStart": "2019-04-10T00:00:00.000Z",
-    "dateEnd": "2019-04-10T00:00:00.000Z",
+    "dateLaunch": "2019-04-10T00:00:00.000Z",
     "tags": [
       "javascript",
       "reddit",
@@ -378,7 +395,7 @@
     "desc": "Drawing classifiers - a didactic project. In Vue.js. With Kasia Kańska.",
     "href": "https://github.com/stared/which-ml-are-you",
     "dateStart": "2018-12-30T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2019-03-16T00:00:00.000Z",
     "tags": [
       "deep-learning",
       "javascript"
@@ -391,7 +408,7 @@
     "desc": "A hands-on deep learning introduction, from pieces. In Jupyter Notebooks.",
     "href": "https://github.com/stared/thinking-in-tensors-writing-in-pytorch",
     "dateStart": "2018-12-23T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2018-12-23T00:00:00.000Z",
     "tags": [
       "deep-learning",
       "pytorch",
@@ -405,7 +422,7 @@
     "desc": "D3.js programing for a Culture.pl project with Kordian Klecha.",
     "href": "http://mapofcomposers.pl/en/",
     "dateStart": "2018-05-15T00:00:00.000Z",
-    "dateEnd": "2018-12-27T00:00:00.000Z",
+    "dateLaunch": "2019-05-08T00:00:00.000Z",
     "tags": [
       "d3js"
     ],
@@ -423,7 +440,7 @@
     "desc": "I am X years old and... [Google autocomplete]",
     "href": "https://p.migdal.pl/weltschmerz/",
     "dateStart": "2015-01-25T00:00:00.000Z",
-    "dateEnd": "2018-08-23T00:00:00.000Z",
+    "dateLaunch": "2018-08-23T00:00:00.000Z",
     "tags": [
       "fun",
       "javascript"
@@ -443,7 +460,7 @@
     "desc": "A collaborative list of interactive Machine Learning, Deep Learning and Stats websites",
     "href": "https://p.migdal.pl/interactive-machine-learning-list/",
     "dateStart": "2018-05-27T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2018-08-12T00:00:00.000Z",
     "tags": [
       "machine-learning",
       "deep-learning",
@@ -458,7 +475,7 @@
     "desc": "Live training loss plot in Jupyter Notebook for Keras, PyTorch and other frameworks.",
     "href": "https://github.com/stared/livelossplot",
     "dateStart": "2018-03-18T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2018-03-19T00:00:00.000Z",
     "tags": [
       "python",
       "deep-learning",
@@ -478,7 +495,7 @@
     "desc": "A deep learning project by Artur Puzio and Grzegorz Uriasz made as part of an internship at deepsense.ai sponsored by The Polish Children's Fund and supervised by Piotr Migdał.",
     "href": "https://github.com/cytadela8/trypophobia",
     "dateStart": "2017-09-03T00:00:00.000Z",
-    "dateEnd": "2017-12-05T00:00:00.000Z",
+    "dateLaunch": "2017-12-05T00:00:00.000Z",
     "tags": [
       "deep-learning",
       "cognitive-science"
@@ -491,7 +508,7 @@
     "desc": "Play with photons, superposition and entanglement. With true quantum mechanics underneath.",
     "href": "http://quantumgame.io/",
     "dateStart": "2014-07-20T00:00:00.000Z",
-    "dateEnd": "2016-07-21T00:00:00.000Z",
+    "dateLaunch": "2016-07-21T00:00:00.000Z",
     "tags": [
       "game",
       "physics"
@@ -523,7 +540,7 @@
     "desc": "Interactive exploration various SVD and other matrix decomposition.",
     "href": "https://p.migdal.pl/matrix-decomposition-viz/",
     "dateStart": "2017-08-13T00:00:00.000Z",
-    "dateEnd": "2017-10-28T00:00:00.000Z",
+    "dateLaunch": "2017-10-19T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -535,8 +552,8 @@
     "title": "Science-based games",
     "desc": "A collaborative notepad with educational and science games.",
     "href": "https://github.com/stared/science-based-games-list",
-    "dateStart": "2017-06-28T00:00:00.000Z",
-    "dateEnd": null,
+    "dateStart": "2017-05-28T00:00:00.000Z",
+    "dateLaunch": "2017-05-28T00:00:00.000Z",
     "tags": [
       "game",
       "list"
@@ -555,7 +572,7 @@
     "desc": "Interactive exploration of hemagglutinin proteins of influenza virus type A.",
     "href": "http://nucleus3d.cent.uw.edu.pl/influenza/",
     "dateStart": "2015-07-27T00:00:00.000Z",
-    "dateEnd": "2015-07-27T00:00:00.000Z",
+    "dateLaunch": "2015-07-27T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -567,7 +584,7 @@
     "desc": "Like posts, add friends and watch your step! PolyJam honourable mention for innovation.",
     "href": "http://globalgamejam.org/2016/games/ritu-blah-blau",
     "dateStart": "2016-01-29T00:00:00.000Z",
-    "dateEnd": "2016-01-31T00:00:00.000Z",
+    "dateLaunch": "2016-01-31T00:00:00.000Z",
     "tags": [
       "game"
     ],
@@ -579,7 +596,7 @@
     "desc": "Addictions and motivations - a wordcloud-like coincidence graph (in Polish)",
     "href": "https://github.com/stared/nalogi-viz",
     "dateStart": "2016-07-29T00:00:00.000Z",
-    "dateEnd": "2016-08-23T00:00:00.000Z",
+    "dateLaunch": "2016-08-23T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -591,7 +608,7 @@
     "desc": "Sankey plot of Polish parliament flows in the last 26 years.",
     "href": "https://github.com/mikolajjj/7kadencji",
     "dateStart": "2015-10-31T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2015-10-31T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -603,7 +620,7 @@
     "desc": "Polish high school final exams - analysis (in Polish).",
     "href": "https://github.com/stared/delab-matury",
     "dateStart": "2015-03-25T00:00:00.000Z",
-    "dateEnd": "2015-10-22T00:00:00.000Z",
+    "dateLaunch": "2015-10-22T00:00:00.000Z",
     "tags": [
       "visualization",
       "data-science"
@@ -616,7 +633,7 @@
     "desc": "Materials from Summer School of Data Analysis for Sociologists (IPython Notebooks, in Polish).",
     "href": "https://github.com/DELabUW/szkola-letnia-2015",
     "dateStart": "2015-05-11T00:00:00.000Z",
-    "dateEnd": "2015-07-20T00:00:00.000Z",
+    "dateLaunch": "2015-07-20T00:00:00.000Z",
     "tags": [
       "data-science",
       "course"
@@ -629,7 +646,7 @@
     "desc": "Interactive graph of Stack Exchange tag coincidence.",
     "href": "http://p.migdal.pl/tagoverflow",
     "dateStart": "2013-09-29T00:00:00.000Z",
-    "dateEnd": "2015-03-01T00:00:00.000Z",
+    "dateLaunch": "2015-02-13T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -648,7 +665,7 @@
     "desc": "Map of Poland with locations and interests of KFnrD fellows.",
     "href": "http://p.migdal.pl/kfnrd_viz/mapa.html",
     "dateStart": "2014-06-18T00:00:00.000Z",
-    "dateEnd": "2014-07-20T00:00:00.000Z",
+    "dateLaunch": "2014-07-20T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -661,7 +678,7 @@
     "desc": "Self-similar visualization of many-body wavefunctions in a quantum Python package.",
     "href": "https://nbviewer.org/github/qutip/qutip-notebooks/blob/master/examples/qubism-and-schmidt-plots.ipynb",
     "dateStart": "2014-03-01T00:00:00.000Z",
-    "dateEnd": "2014-04-01T00:00:00.000Z",
+    "dateLaunch": "2014-04-01T00:00:00.000Z",
     "tags": [
       "visualization",
       "physics"
@@ -674,7 +691,7 @@
     "desc": "Visualizations of metadata from a public domain set of Polish books.",
     "href": "https://github.com/stared/wizualizacja-wolnych-lektur",
     "dateStart": "2013-02-17T00:00:00.000Z",
-    "dateEnd": "2013-03-19T00:00:00.000Z",
+    "dateLaunch": "2013-06-14T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -686,7 +703,7 @@
     "desc": "Static coincidence graphs for Stack Exchange Q&A sites.",
     "href": "https://github.com/stared/tag-graph-map-of-stackexchange/wiki",
     "dateStart": "2012-10-28T00:00:00.000Z",
-    "dateEnd": "2012-12-13T00:00:00.000Z",
+    "dateLaunch": "2012-12-13T00:00:00.000Z",
     "tags": [
       "visualization"
     ],
@@ -698,7 +715,7 @@
     "desc": "An unconference - all participants are speakers and there are not off-topics.",
     "href": "http://offtopicarium.wikidot.com/",
     "dateStart": "2012-08-10T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2012-08-10T00:00:00.000Z",
     "tags": [
       "event"
     ],
@@ -710,7 +727,7 @@
     "desc": "A summer camp math/phys/cs camp for high schools students.",
     "href": "http://warsztatywww.pl/",
     "dateStart": "2007-09-09T00:00:00.000Z",
-    "dateEnd": null,
+    "dateLaunch": "2007-09-09T00:00:00.000Z",
     "tags": [
       "event"
     ],

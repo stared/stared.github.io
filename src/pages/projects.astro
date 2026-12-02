@@ -19,7 +19,7 @@ function iconKind(href: string): 'github' | null {
 
 const projects = (await getCollection('projects'))
   .map((entry) => entry.data)
-  .sort((a, b) => b.dateStart.localeCompare(a.dateStart));
+  .sort((a, b) => b.dateLaunch.localeCompare(a.dateLaunch));
 ---
 
 <BaseLayout title="Projects" description="Numerous projects by Piotr Migdał.">

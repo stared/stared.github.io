@@ -63,7 +63,7 @@ const projects = defineCollection({
     desc: z.string(),
     href: z.string(),
     dateStart: z.string(),
-    dateEnd: z.string().nullable().optional(),
+    dateLaunch: z.string(),
     github: z.string().optional(),
     tags: z.array(z.string()).default([]),
     mentions: z.array(mentionSchema).optional(),
