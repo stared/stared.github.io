@@ -43,7 +43,7 @@ At the same time, we really want to:
 
 - **Fun to play, accessible** — so anyone interested in puzzle games can start their adventure. No need for a PhD in quantum physics!
 - **Physics only** — all elements are physical: no Star Trek-like teleportation, no faster-than-light communication, no lasers you can see and hear in the empty space. We want to keep it weird and real at the same.
-- **Learning as an optional side-effec**t — you can play purely for fun, but if you want, it will provide an opportunity to learn about light, wave physics, optics, and quantum mechanics.
+- **Learning as an optional side-effect** — you can play purely for fun, but if you want, it will provide an opportunity to learn about light, wave physics, optics, and quantum mechanics.
 - **Open source** — open for contributions, and reusable in other projects: games, didactic materials.
 
 So, we go by matra of [the collaborative list of science-based games](https://github.com/stared/science-based-games-list):

@@ -199,7 +199,7 @@ With respect to risk-taking, testosterone changes a lot:
 
 E.g. males in their 20s are almost 4x more likely to die than females, mostly due to accidents. See [mortality in Poland in 1950 and 2013, by age and gender](https://plot.ly/~PiotrMigdal/33/mortality-in-poland-in-1950-and-2013-by-age-and-gender/) by me. To get a more fine-grained analysis, [this chart shows how you will probably die, and it’s changed a lot in 100 years](http://www.brisbanetimes.com.au/national/health/this-chart-shows-how-you-will-probably-die-and-its-changed-a-lot-in-100-years-20160509-gopmgh.html) by Inga Ting.
 
-There are plenty of men interested in having one partner for life, and women interested in casual sex. Yet, there is an imbalance (otherwise we would have 1:1 ratio of male and female sex workers). Why? Homo sapiens females are likely to be more choosy when it comes to selecting their partners. You don’t need to dig too deep to learn about these phenomena, just see these Wikipedia pages: [Mate choice](https://en.wikipedia.org/wiki/Mate_choice), [Parental investment: Sexual selection](https://en.wikipedia.org/wiki/Parental_investment#Sexual_selection) and [Bateman’s principle](https://en.wikipedia.org/wiki/Bateman%27s_principle). Another way of saying this is that women (on average) have higher standards. One practical remark is that:
+There are plenty of men interested in having one partner for life, and women interested in casual sex. Yet, there is an imbalance (otherwise we would have a 1:1 ratio of male and female sex workers). Why? Homo sapiens females are likely to be more choosy when it comes to selecting their partners. You don’t need to dig too deep to learn about these phenomena, just see these Wikipedia pages: [Mate choice](https://en.wikipedia.org/wiki/Mate_choice), [Parental investment: Sexual selection](https://en.wikipedia.org/wiki/Parental_investment#Sexual_selection) and [Bateman’s principle](https://en.wikipedia.org/wiki/Bateman%27s_principle). Another way of saying this is that women (on average) have higher standards. One practical remark is that:
 
 - [Men Are More Likely to Be Sexually Attracted to Their Opposite-Sex Friends](http://nymag.com/scienceofus/2016/10/men-are-more-likely-to-be-sexually-attracted-to-friends.html) by Drake Baer
 
@@ -209,7 +209,7 @@ So yes, there is some asymmetry to deal with. This is the balance of valuing fri
 
 Beware - places dominated by frustrated, cynical men are rarely good places for healthy growth. While these 3 points are essentially correct, the conclusions are harmful. If you are interested in women only for sex, I guarantee that you will have a shallow and unfulfilling life. Vide [The Infernal Inner Lives of Incels](https://www.playboy.com/read/the-infernal-inner-lives-of-incels-1).
 
-The traditional ways to deal with that is to say that (hetero)men and women cannot be friends. What’s the problem with having friends you find attractive? (Hint: no, you don’t need to hit on everyone you find attractive.)
+The traditional way to deal with that is to say that (hetero)men and women cannot be friends. What’s the problem with having friends you find attractive? (Hint: no, you don’t need to hit on everyone you find attractive.)
 
 ![Bisexuals with no friends - Philosoraptor Meme](./bisexuals_no_friends_philosoraptor_meme.jpg)
 

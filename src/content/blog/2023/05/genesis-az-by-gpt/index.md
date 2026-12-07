@@ -1,5 +1,5 @@
 ---
-title: Genesis 1 but every word begins with 'A' - with GPT4
+title: Genesis 1 but every word begins with 'A' - with GPT-4
 description: >-
   "At arrival, Almighty assembled above and abyss."
   Can GPT4 write constrained poetry?

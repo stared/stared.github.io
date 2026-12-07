@@ -58,7 +58,7 @@ I had 5 participants (3 girls, 2 boys), who had background mostly in algorithms,
 - My projects (selected)
   - [TagOverflow](http://p.migdal.pl/tagoverflow/) - coincidence of tags from the Stack Exchange network
   - [Map of KFnrD fellows and their interests, years 1997-2013](http://p.migdal.pl/kfnrd_viz/mapa.html)
-- [Hackpad](https://hackpad.com/) for sharing links (to materials, data, projects, solutions to their particular projects). I find it more convenient that sending emails over and over (especially as 2 boys joined it the second day) and for plain text is is better than Google Docs (clear indication who added which line; no font size/style)
+- [Hackpad](https://hackpad.com/) for sharing links (to materials, data, projects, solutions to their particular projects). I find it more convenient than sending emails over and over (especially as 2 boys joined it the second day) and for plain text it is better than Google Docs (clear indication who added which line; no font size/style)
 - Setting local server (`$ python2 -m SimpleHTTPServer` then open http://localhost:8000)
 - Git - for version control
   - [Try Git](https://try.github.io/) for learning how it works and in general GitHub help

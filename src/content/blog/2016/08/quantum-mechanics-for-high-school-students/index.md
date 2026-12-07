@@ -6,7 +6,7 @@ tags:
   - education
   - tech
   - quantum
-description: "Outlines and materials related to my basics courses, with light polarization as the quantum information carrier."
+description: "Outlines and materials related to my basic courses, with light polarization as the quantum information carrier."
 image: ./2016-08-15-quantum-whiteboard-julia.jpg
 mentions:
   - text: "shared on r/Physics with over 300 upvotes"
@@ -25,7 +25,7 @@ _A participant, Julia Amorós Binefa, and the no-cloning theorem - ICFO, 2012._
 
 A few times I gave introductions to quantum mechanics for talented high-school students, in Poland (2011, 2016) and in Spain[^catalonia] (2011, 2012). I have been sharing the materials over the course of years. Now I have found some time[^finding_time] to clean it up a bit, hoping that you may find it useful or inspiring.
 
-It certainly keeps inspiring me! First two workshops convinced me that quantum mechanics isn't that hard or bizarre and can be explained to motivated high-school students[^who_can]. Moreover, it resulted in the [Quantum Game with Photons](http://quantumgame.io). It's still in development, but already playable at this stage (and certainly sufficient as a sandbox for interferometers - use `∞` mode).
+It certainly keeps inspiring me! The first two workshops convinced me that quantum mechanics isn't that hard or bizarre and can be explained to motivated high-school students[^who_can]. Moreover, it resulted in the [Quantum Game with Photons](http://quantumgame.io). It's still in development, but already playable at this stage (and certainly sufficient as a sandbox for interferometers - use `∞` mode).
 
 ## My approach
 
@@ -57,7 +57,7 @@ Working with electrons as the two-state system (spin up, spin down) has some ben
 
 ### How
 
-Moreover, when it comes to the mathematical tools, I try not treating them as a necessary evil or means to an end, as:
+Moreover, when it comes to the mathematical tools, I try not to treat them as a necessary evil or means to an end, as:
 
 - complex numbers are interesting on their own (fractals, [polynomial roots](http://math.ucr.edu/home/baez/roots/)),
 - polarization of light is interesting on its own (photography, electromagnetism),
@@ -123,7 +123,7 @@ What is that, how can we act on it (wave plates, polarizers, rotation by a solut
 
 `2.` Quants and measurement
 
-Single photons behave in the same as a classical wave, just they can't be measured partially, only 0/1. And then the quantum measurement is the most intuitive interpolation of the classical measurement.
+Single photons behave in the same way as a classical wave, just they can't be measured partially, only 0/1. And then the quantum measurement is the most intuitive interpolation of the classical measurement.
 
 `3.` Superposition vs mixture
 
@@ -131,7 +131,7 @@ How to tell the difference using interference. Detection of the light-sensitive 
 
 `4.` Entanglement
 
-What is that? Why it is the most intuitive approach to more particles? Relation between interference, entanglement and looking at objects.
+What is that? Why is it the most intuitive approach to more particles? Relation between interference, entanglement and looking at objects.
 
 I was positively surprised that all points were easy and enjoyable for the participants. There was a slight slowdown with the tensor product, but it wasn't a blocker.
 
