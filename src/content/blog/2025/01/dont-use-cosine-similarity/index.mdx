@@ -27,7 +27,7 @@ Just as Midas discovered that turning everything to gold wasn't always helpful, 
 Embeddings are so captivating that my most popular blog post remains [king - man + woman = queen; but why?](https://p.migdal.pl/blog/2017/01/king-man-woman-queen-why).
 We have [word2vec](https://p.migdal.pl/blog/2017/01/king-man-woman-queen-why), [node2vec](https://snap.stanford.edu/node2vec/), [food2vec](https://jaan.io/food2vec-augmented-cooking-machine-intelligence/), [game2vec](https://github.com/warchildmd/game2vec), and if you can name it, someone has probably turned it into a vec. If not yet, it's your turn!
 
-When we work with raw IDs, we're blind to relationships. Take the words "brother" and "sister" — to a computer, they might as well be "xkcd42" and "banana". But with vectors, we can discover relationships between them — both to provide as a structured input to a machine learning models, and on its own, to find similar items.
+When we work with raw IDs, we're blind to relationships. Take the words "brother" and "sister" — to a computer, they might as well be "xkcd42" and "banana". But with vectors, we can discover relationships between them — both to provide as a structured input to a machine learning model, and on its own, to find similar items.
 
 Let's focus on sentence embeddings from Large Language Models (LLMs), as they are one of the most popular use cases for embeddings. Modern LLMs are so powerful at this that they can capture the essence of text without any fine-tuning. In fact, recent research shows these embeddings are almost as revealing as the original text - see Morris et al., [Text Embeddings Reveal (Almost) As Much As Text](https://arxiv.org/abs/2310.06816), (2023).
 Yet, with great power comes great responsibility - both in terms of how we use these powerful models and how we protect the privacy of the data we store and process.
@@ -48,7 +48,7 @@ We can use [OpenAI text-embedding-3-large](https://platform.openai.com/docs/guid
 - B: `[-0.066795, -0.052274, -0.015973,  0.077706,  0.044226, ...]`
 - C: `[-0.011167,  0.017812, -0.018655,  0.006625,  0.018506, ...]`
 
-These vectors are quite long - text-embedding-3-large has up 3072 dimensions - to the point that [we can truncate them at a minimal loss of quality](https://openai.com/index/new-embedding-models-and-api-updates/).
+These vectors are quite long - text-embedding-3-large has up to 3072 dimensions - to the point that [we can truncate them at a minimal loss of quality](https://openai.com/index/new-embedding-models-and-api-updates/).
 When we calculate cosine similarity, we get 0.750 between A and C (the semantically similar sentences), and 0.576 between A and B (the lexically similar ones). These numbers align with what we'd expect - the meaning matters more than spelling!
 
 ## What is cosine similarity?
@@ -99,7 +99,7 @@ In practical cases, we don't want to center or normalize vectors during each pai
 ## Problems with cosine similarity as a measure of similarity
 
 Using cosine similarity as a training objective for machine learning models is perfectly valid and mathematically sound.
-As we just seen, it's a combination of two fundamental operations in deep learning: dot product and normalization.
+As we've just seen, it's a combination of two fundamental operations in deep learning: dot product and normalization.
 The trouble begins when we venture beyond its comfort zone, specifically when:
 
 - The cost function used in model training isn't cosine similarity (usually it is the case!).
@@ -116,7 +116,7 @@ Sure, back in the days of an image detection model VGG16 I was using logit vecto
 We are safe only if the model itself uses cosine similarity or a direct function of it - usually implemented as a dot product of vectors that are kept normalized. Otherwise, we use a quantity we have no control over. It may work in one instance, but not in another. If some things are extremely similar, sure, it is likely that many different measures of similarity will give similar results. But if they are not, we are in trouble.
 
 In general, it is a part of a broader subject of unsupervised machine vs self-supervised learning.
-In the first one, we take an arbitrary function and we get some notions or similarity. Yet, there is no way to evaluate it.
+In the first one, we take an arbitrary function and we get some notions of similarity. Yet, there is no way to evaluate it.
 The second one, self-supervised learning, is a predictive model, in which we can directly evaluate the quality of prediction.
 
 ### Is it the right kind of similarity?
@@ -157,7 +157,7 @@ And remember, this is just a toy example with five sentences. In real-world appl
 
 ### The most powerful approach
 
-The best approach is to directly use LLM query to compare two entries. So, first, start with [a powerful model of your choice](https://lmarena.ai/?leaderboard). Then, we can write something in the line of:
+The best approach is to directly use an LLM query to compare two entries. So, first, start with [a powerful model of your choice](https://lmarena.ai/?leaderboard). Then, we can write something in the line of:
 
 > "Is {"{"}sentence_a{"}"} a plausible answer to {"{"}sentence_b{"}"}?"
 
@@ -217,7 +217,7 @@ If you need a primer, there is a [matrix decomposition exercise](https://colab.r
 
 Sure, we can train a model. Maybe even train on artificially generated data - but what if we want to avoid this step entirely? We got used to zero-shot learning, and it is not easy to go back.
 
-One of the quickest fixes is to add prompt to the text, so to set the apparent context.
+One of the quickest fixes is to add a prompt to the text, so to set the apparent context.
 A simple example — let's have the list of [Time's 100 Most Significant Figures in History](https://ideas.time.com/2013/12/10/whos-biggest-the-100-most-significant-figures-in-history/). Let's say we want to see who is the most similar to Isaac Newton.
 
 ![](./time-newton-sim1.png)
@@ -232,7 +232,7 @@ So, let's try another approach, by making nationality the subject of the sentenc
 
 ![](./time-newton-sim3.png)
 
-Now we get much better answer!
+Now we get a much better answer!
 To be clear - while I have found this approach useful, it is not a silver bullet.
 Depending on how to formulate the prompt, we can get a slight bias towards our goal, or something actually solving our problem.
 

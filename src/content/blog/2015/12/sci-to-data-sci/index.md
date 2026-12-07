@@ -13,7 +13,7 @@ migdal_score: 1
 
 ![Science to Data Science (goofy)](./science-data-science-goofy.png)
 
-**tl;dr** After finishing my PhD in quantum information, I turned to data science. I couldn't be happier about this transition! Compared with academia, data science world looks to me like a wonderland.
+**tl;dr** After finishing my PhD in quantum information, I turned to data science. I couldn't be happier about this transition! Compared with academia, the data science world looks to me like a wonderland.
 
 When meeting acquaintances, the typical conversation goes as follows:
 
@@ -24,7 +24,7 @@ When meeting acquaintances, the typical conversation goes as follows:
 - acq: _Oh, I see... \[and an awkward silence\]_
 - me: _But it's legal!_
 
-I do data science freelancing. That is, I take contracts related to machine learning (predicting things, e.g. user growth of a company), data visualization (custom charts in D3.js), preparing and conducting trainings in data analysis (e.g. in [scikit-learn and Spark](http://workshops.deepsense.io/)), and other data expertise tasks (e.g. merging data from various source). It's rather a consulting-like service than being a code-monkey.
+I do data science freelancing. That is, I take contracts related to machine learning (predicting things, e.g. user growth of a company), data visualization (custom charts in D3.js), preparing and conducting trainings in data analysis (e.g. in [scikit-learn and Spark](http://workshops.deepsense.io/)), and other data expertise tasks (e.g. merging data from various sources). It's rather a consulting-like service than being a code-monkey.
 
 I aim at short projects - I like energy, deadlines (sic!), and novelty. Typically I run 2-3 projects simultaneously.
 Some projects are purely commercial, some are academic or for NGOs (but still with grant money), some are my personal side-projects.
@@ -50,7 +50,7 @@ Right now, I love it! Here is why:
 - I interact with various people (IT, marketing, management and scientists) rather than only with fellow scientists.
 - I still travel a lot (mostly to lead my trainings).
 
-The overall difference is tremendous - from swings between depression and frustration (with occasional rays of hope) and a very unproductive state by default, to feeling great and learning a lot. Of course, it is also a function on my personal traits (chaotic, hot-headed, multidisciplinary, loving data, disliking hierarchy, a bit narcissistic[^1]) and my particular experience of academia.
+The overall difference is tremendous - from swings between depression and frustration (with occasional rays of hope) and a very unproductive state by default, to feeling great and learning a lot. Of course, it is also a function of my personal traits (chaotic, hot-headed, multidisciplinary, loving data, disliking hierarchy, a bit narcissistic[^1]) and my particular experience of academia.
 
 I was afraid that the escape from academia would burn bridges, especially as I was openly saying I wanted to move out straight after my PhD defense[^2]. Yet, from time to time I am being invited for scientific talks or collaboration, even when I make it explicit that I am no longer in academia (or aim to be again). Furthermore, I feel that it's easier for me to contribute to education[^3] as an independent freelancer than from within the system[^4].
 
@@ -64,7 +64,7 @@ Don't try to treat it as an unconditional recommendation of data science freelan
 
 Data science is great, but you need to enjoy programming, dealing with real & dirty data and with "good enough" solutions. (But no, you don't need to work in adverts or finance.)
 
-Freelancing is a perpendicular dimension (the "normal way" to do data science is via full-time works). Whether you love or hate freelancing boils down to your psychological traits and whether you are able to get clients. As I like to say:
+Freelancing is a perpendicular dimension (the "normal way" to do data science is via full-time work). Whether you love or hate freelancing boils down to your psychological traits and whether you are able to get clients. As I like to say:
 
 > Freelancing is something exactly between having holidays and deadlines all the time.
 

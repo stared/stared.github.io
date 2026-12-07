@@ -99,14 +99,14 @@ Applying for a job involves being asked technical questions - on the phone or Sk
 
 - [Data Science Interviews - Trey Causey](http://treycausey.com/data_science_interviews.html)
 
-If you need learn basic algorithms and data structures, I recommend:
+If you need to learn basic algorithms and data structures, I recommend:
 
 - [Algorithms at Coursera by Wayne and Sedgewick](https://www.coursera.org/course/algs4partI) if you like MOOCs
 - [T. Cormen, C. Leiserson, R. Rivest and C. Stein, Introduction to Algorithms](https://en.wikipedia.org/wiki/Introduction_to_Algorithms) - a classical, in-depth book
 
 If you get no technical questions, it may be a red flag.
 If you get only software engineering questions, it may be a sign that they want to hire a programmer, not - a data scientist (no matter what their job calling says);
-and given you background you want to be a Type A Data scientist (i.e. more a statistician than a regular programmer), according to [this taxonomy](https://www.quora.com/What-is-a-data-scientist-3/answer/Michael-Hochster).
+and given your background you want to be a Type A Data scientist (i.e. more a statistician than a regular programmer), according to [this taxonomy](https://www.quora.com/What-is-a-data-scientist-3/answer/Michael-Hochster).
 
 When they consider hiring you, this piece is crucial:
 
@@ -128,14 +128,14 @@ tl;dr: both are good choices. Pick one you prefer for any reason; two really goo
 - _This thing is great! I want to apply it to [some other data]. Oh, it is in [a language]!_
 - Having a community of people from whom you can learn.
 
-I mean, there are use cases when one is better than the other. But in the majority of tasks both are fine. And well (some may disagree), but they are tools, not religions (no need of fighting, not need of using exclusively one).
+I mean, there are use cases when one is better than the other. But in the majority of tasks both are fine. And well (some may disagree), but they are tools, not religions (no need of fighting, no need of using exclusively one).
 
 **EDIT** (Jun 2018):
 
 - [Python eats away at R: Top Software for Analytics, Data Science, Machine Learning in 2018: Trends and Analysis](https://www.kdnuggets.com/2018/05/poll-tools-analytics-data-science-machine-learning-results.html)
 - In _What language would you recommend new data scientists learn first?_ from [2017 Kaggle survey](What language would you recommend new data scientists learn first?) - Python wins with R
 
-I won't point to a general tutorials - there are tons of it and personal preferences vary (MOOCs, interactive courses, websites, textbooks, ...) and I tried to link only to things I recommend myself.
+I won't point to general tutorials - there are tons of them and personal preferences vary (MOOCs, interactive courses, websites, textbooks, ...) and I tried to link only to things I recommend myself.
 When I provide links - it is usually web materials rather than classical books. And it is for a reason:
 
 - things change fast; a 2-year old book on a programming language may be well out-of-date,
@@ -175,8 +175,8 @@ For Python, I would suggest installing it (Python 3) through [Anaconda](https://
 
 ## Statistics and Machine Learning
 
-You need some basic linear algebra (vectors, matrices, SVD, ...), calculus (exp, log, differentiation, integration, ...) probability (independence, conditional probability, ...), but if you are from natural science background, you already know that.
-It does not mean that you know all - it just means that right now you have mathematical skills sufficient to be an employable data scientists and you are able to read about other methods, algorithms, etc.
+You need some basic linear algebra (vectors, matrices, SVD, ...), calculus (exp, log, differentiation, integration, ...), probability (independence, conditional probability, ...), but if you are from natural science background, you already know that.
+It does not mean that you know all - it just means that right now you have mathematical skills sufficient to be an employable data scientist and you are able to read about other methods, algorithms, etc.
 
 - [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 - [Machine Learning at Coursera by Andrew Ng](https://www.coursera.org/learn/machine-learning)
@@ -196,7 +196,7 @@ It's a fast changing field - I am constantly tracking new libraries and updates 
 
 ## Other software skills
 
-Often you will need to install something, collaborate with others and do other tasks. The crucial point so to know what is possible - especially not to reinvent the wheel.
+Often you will need to install something, collaborate with others and do other tasks. The crucial point is to know what is possible - especially not to reinvent the wheel.
 
 - basics of bash/shell (`cd`, `ls`, `pwd`, `head`, `wc`, `wget`)
   - [UNIX Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
@@ -239,7 +239,7 @@ Personally, I enjoy the most working on data I care about and find genuinely int
 It drives my motivation much more than any competition could. Also, this way it is a complete data science - from asking questions and getting data to presenting the results in a meaningful form.
 
 Making results public, including code, is a great room for both feedback and building a showcase.
-It can be an IPython Notebook, or a website, or even a just a plot (but then be sure to sign it - if it goes viral you want to get due recognition!). E.g. some mine (see also [Projects](https://p.migdal.pl/projects)):
+It can be an IPython Notebook, or a website, or even just a plot (but then be sure to sign it - if it goes viral you want to get due recognition!). E.g. some mine (see also [Projects](https://p.migdal.pl/projects)):
 
 - [Polish Book Themes](http://p.migdal.pl/wizualizacja-wolnych-lektur/polish_books_themes.html)
 - [TagOverflow](http://p.migdal.pl/tagoverflow/) - graph of tags from Stack Exchange sites
@@ -253,7 +253,7 @@ EDIT (Feb 2018): If you want to play with data [Kaggle Datasets](http://kaggle.c
 
 ## Data science boot camps
 
-It’s totally fine to learn things on your own. But doing on a boot camp may be a huge boosts - motivational, with access to tutors/experts, with job opportunities. Here are some camps I am aware of:
+It’s totally fine to learn things on your own. But doing on a boot camp may be a huge boost - motivational, with access to tutors/experts, with job opportunities. Here are some camps I am aware of:
 
 - [BIG DIVE](http://www.bigdive.eu/) - _Development, Visualization and Data Science_
   - [BIG DIVE, czyli o dawaniu nura w dane](http://smarterpoland.pl/index.php/2013/05/big-dive-czyli-o-nurkowaniu-w-danych/) (in Polish) - I participated in the 1st edition!
@@ -274,10 +274,10 @@ Some bigger tech companies (Facebook, Google, IBM, Microsoft) offer internships�
 - [What companies have data science internships? - Quora](https://www.quora.com/What-companies-have-data-science-internships)
 
 Aim at tech companies (to actually work in data science).
-In the [San Francisco] Bay Area (i.e. north of Silicon Valley) there are plenty opportunities to learn data science - it should be your primary destination.
+In the [San Francisco] Bay Area (i.e. north of Silicon Valley) there are plenty of opportunities to learn data science - it should be your primary destination.
 To work in US you need to get J-1 visa (of course, after they want you), but it's relatively easy (but takes ~2-3 months).
 
-Once on-site, start look for various meeting and hackathons, especially via [Meetups](http://www.meetup.com/). Search for anything that may fit (data science, R communities, big data etc) and try to visit a lot of events. In the Bay Area it is an advantage to be "bold". So don't be afraid to asking about or for anything, starting talking to people etc - on the average it will be much better than taking a passive posture. See also:
+Once on-site, start look for various meetings and hackathons, especially via [Meetups](http://www.meetup.com/). Search for anything that may fit (data science, R communities, big data etc) and try to visit a lot of events. In the Bay Area it is an advantage to be "bold". So don't be afraid to ask about or for anything, starting talking to people etc - on the average it will be much better than taking a passive posture. See also:
 
 - [A brief guide to tech internships](http://alexeymk.com/a-brief-guide-to-tech-internships/)
 - [How to intern in Silicon Valley with a J1 visa](http://web.archive.org/web/20150413000314/http://blog.sendtoinc.com/2013/12/11/silicon-valley-internship-j1-visa/)
@@ -314,7 +314,7 @@ EDIT (Feb 2018) - some of my new introductions:
 
 This blog post started as emails, and went through a stage of an extract of emails (shared on Google Docs). It took me way more time than I expected to present it in the current form.
 
-There are many people who helped me with this post, at its various stages (starting from asking me questions!). But I would like to especially thank to: Adam Goliński, Sebastian Jaszczur, Kasia Kulma and Robert Bogucki for their remarks on the final version.
+There are many people who helped me with this post, at its various stages (starting from asking me questions!). But I would like to especially thank Adam Goliński, Sebastian Jaszczur, Kasia Kulma and Robert Bogucki for their remarks on the final version.
 
 I would love to hear your feedback! Did you find it useful? Or maybe you would recommend another learning strategy? Or additional links?
 

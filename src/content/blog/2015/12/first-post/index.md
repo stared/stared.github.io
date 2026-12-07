@@ -36,7 +36,7 @@ See also:
 
 ## What's going there?
 
-I have in mind some entires on data science, academia and education. Also, I want to:
+I have in mind some entries on data science, academia and education. Also, I want to:
 
 - **blogify emails** I am resending over and over (book reviews, collections of links, pieces of advice),
 - **archive** my post scattered over various places,

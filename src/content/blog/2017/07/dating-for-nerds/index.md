@@ -47,7 +47,7 @@ Some great minds consider this problem notoriously hard:
 > - [What I believe by Scott Aaronson](http://www.scottaaronson.com/blog/?p=2119), a wider context in [Untitled by Scott Alexander ](http://slatestarcodex.com/2015/01/01/untitled/)
 
 But well, _fortune favours the bold_. :)
-I spiked it with numerous references, so even if you fine with dating, you may find a few interesting links (I am [an unabashed link hoarder](https://pinboard.in/u:pmigdal)).
+I spiked it with numerous references, so even if you're fine with dating, you may find a few interesting links (I am [an unabashed link hoarder](https://pinboard.in/u:pmigdal)).
 
 ### Who's that for?
 
@@ -111,7 +111,7 @@ In short - being very picky and having a main focus other than mating makes dati
 
 [![Einstein sex genius - WulffmorgentHaller webcomic strip ](./einstein_strip_genius_wulffmorgenthaler.jpg)](http://web.archive.org/web/20120318003901/http://wulffmorgenthaler.com/strip/2010/04/02/)
 
-> [(C) by WulffmorgentHaler (2010), used with permission](https://twitter.com/mikaelwulff/status/881894399185211394)
+> [(C) by WulffmorgentHaller (2010), used with permission](https://twitter.com/mikaelwulff/status/881894399185211394)
 
 Don’t get me wrong - witty humour and an extensive vocabulary may help a lot, as well as some possible side-effects (such as good social standing or popularity). Just - sheer brainpower is not enough.
 Your intellect makes some of tasks way easier, but one of the key [Smart Guy Productivity Pitfalls](http://bookofhook.blogspot.com/2013/03/smart-guy-productivity-pitfalls.html) is to use it in lieu of effort.

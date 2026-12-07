@@ -66,7 +66,7 @@ I wanted to add that we cannot take a “screenshot” of what we see, inside ou
 
 ![](./06.jpeg)
 
-Speaking of what “what people have in their minds”, let’s focus on a stereotypical teenager’s vision ([see some drawings by CollegeHumor](http://www.collegehumor.com/post/6308305/porn-o-vision)). Here we go — [a Generative Adversarial Network for creating images (a wonderful overview)](https://blog.floydhub.com/gans-story-so-far/). But with one more knob — is a picture Safe Work Work or not.
+Speaking of “what people have in their minds”, let’s focus on a stereotypical teenager’s vision ([see some drawings by CollegeHumor](http://www.collegehumor.com/post/6308305/porn-o-vision)). Here we go — [a Generative Adversarial Network for creating images (a wonderful overview)](https://blog.floydhub.com/gans-story-so-far/). But with one more knob — is a picture Safe Work Work or not.
 
 ![](./07.jpg)
 

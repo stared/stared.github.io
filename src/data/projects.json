@@ -156,7 +156,7 @@
   {
     "id": "-2",
     "title": "15 Years of StarCraft II Balance Changes Visualized",
-    "desc": "A D3.js visualization of all unit changed, parsed with LLMs",
+    "desc": "A D3.js visualization of all unit changes, parsed with LLMs",
     "href": "https://p.migdal.pl/sc2-balance-timeline/",
     "dateStart": "2025-12-31T00:00:00.000Z",
     "dateLaunch": "2025-12-31T00:00:00.000Z",
@@ -286,7 +286,7 @@
   },
   {
     "id": "4",
-    "title": "Tensor diagrams - Penrose graphical notation in D3.js ",
+    "title": "Tensor diagrams - Penrose graphical notation in D3.js",
     "desc": "Visualization of tensor diagrams - useful for quantum computing, deep learning, Markov chains. With Claudia Zendejas-Morales.",
     "href": "https://github.com/Quantum-Flytrap/tensor-diagrams",
     "dateStart": "2021-06-13T00:00:00.000Z",
@@ -419,7 +419,7 @@
   {
     "id": "12",
     "title": "Map of Polish Composers",
-    "desc": "D3.js programing for a Culture.pl project with Kordian Klecha.",
+    "desc": "D3.js programming for a Culture.pl project with Kordian Klecha.",
     "href": "http://mapofcomposers.pl/en/",
     "dateStart": "2018-05-15T00:00:00.000Z",
     "dateLaunch": "2019-05-08T00:00:00.000Z",
@@ -537,7 +537,7 @@
   {
     "id": "18",
     "title": "Matrix factorization viz",
-    "desc": "Interactive exploration various SVD and other matrix decomposition.",
+    "desc": "Interactive exploration of SVD and other matrix decompositions.",
     "href": "https://p.migdal.pl/matrix-decomposition-viz/",
     "dateStart": "2017-08-13T00:00:00.000Z",
     "dateLaunch": "2017-10-19T00:00:00.000Z",
@@ -712,7 +712,7 @@
   {
     "id": "31",
     "title": "Offtopicarium",
-    "desc": "An unconference - all participants are speakers and there are not off-topics.",
+    "desc": "An unconference - all participants are speakers and there are no off-topics.",
     "href": "http://offtopicarium.wikidot.com/",
     "dateStart": "2012-08-10T00:00:00.000Z",
     "dateLaunch": "2012-08-10T00:00:00.000Z",
@@ -724,7 +724,7 @@
   {
     "id": "32",
     "title": "Wakacyjne Warsztaty Wielodyscyplinarne",
-    "desc": "A summer camp math/phys/cs camp for high schools students.",
+    "desc": "A summer math/phys/cs camp for high school students.",
     "href": "http://warsztatywww.pl/",
     "dateStart": "2007-09-09T00:00:00.000Z",
     "dateLaunch": "2007-09-09T00:00:00.000Z",

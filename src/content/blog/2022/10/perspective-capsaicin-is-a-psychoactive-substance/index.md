@@ -2,7 +2,7 @@
 title: "Perspective: capsaicin is a psychoactive substance"
 description: >-
   Capsaicin, the active substance in chili peppers, acts on vanilloid receptors
-  (TRPV1) and alters adrenaline and endorphine levels.
+  (TRPV1) and alters adrenaline and endorphin levels.
 date: "2022-10-15T14:15:15.143Z"
 tags:
   - cognition
@@ -20,11 +20,11 @@ Capsaicin (8-methyl-N-vanillyl-6-nonenamide) is a substance found in chili peppe
 
 ![](./00.png)
 
-Isn’t calling it a psychoactive substance a stretch? Well, let’s look up [a mainsteam definition as found on Wikipedia](https://en.wikipedia.org/wiki/Capsaicin):
+Isn’t calling it a psychoactive substance a stretch? Well, let’s look up [a mainstream definition as found on Wikipedia](https://en.wikipedia.org/wiki/Capsaicin):
 
 > “A psychoactive drug, psychopharmaceutical, psychoactive agent, or psychotropic drug, is a chemical substance that changes functions of the nervous system and results in alterations in perception, mood, consciousness, cognition or behavior.”
 
-While in principle anything we eat affects our neurous system, not everything acts direcly on neurotransmitters. In case of capsaicin it is both a direct interation (vanilloid receptors) and as secondary effects —related to adrenaline and endorphines.
+While in principle anything we eat affects our nervous system, not everything acts directly on neurotransmitters. In the case of capsaicin it is both a direct interaction (vanilloid receptors) and secondary effects — related to adrenaline and endorphins.
 
 In mild doses, it brings a sensation of excitement (most likely adrenaline). It is mouthwatering even when I just think about it. My favorite dose is when I have a delicate sweat on my forehead, but not yet involuntary tears.
 
@@ -39,7 +39,7 @@ As for some other psychoactive substances, there is tolerance growth. Hopefully,
 
 LD50 for humans is estimated to be 0.5–5g/kg. It would take around 100g of pure capsaicin to be deadly — but good luck with taking as much! So the ratio of deadly to active dose is around 1000000x. For caffeine, it is around 100x (coffee ~ 100mg, LD50 ~ 10g). As a side remark, in 1830s, Honoré de Balzac wrote with great passion about [The Pleasures and Pains of Coffee](https://urbigenous.net/library/pleasures_pains_coffee.html).
 
-A recent paper [A Neglected Link Between the Psychoactive Effects of Dietary Ingredients and Consciousness-Altering Drugs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6706955/) considers eating normal amounts of spicy food microdosing of capsaicin. Another paper shows that preferece for spicy food is related to sensation-seeking, see [Personality factors predict spicy food liking and intake](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3607321/).
+A recent paper [A Neglected Link Between the Psychoactive Effects of Dietary Ingredients and Consciousness-Altering Drugs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6706955/) considers eating normal amounts of spicy food microdosing of capsaicin. Another paper shows that preference for spicy food is related to sensation-seeking, see [Personality factors predict spicy food liking and intake](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3607321/).
 
 Oh, capsaicin is a mechanism to ward off mammals. But then appeared homo sapiens, the apex predator of pain fruits.
 

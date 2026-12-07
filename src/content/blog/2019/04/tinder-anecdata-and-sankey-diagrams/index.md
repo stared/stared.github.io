@@ -175,7 +175,7 @@ Some went longer in their methodology:
 
 ![](./10.png)
 
-Well, while it may not as visually pleasing as a D3.js Sankey diagram, it’s up to the point.
+Well, while it may not be as visually pleasing as a D3.js Sankey diagram, it’s up to the point.
 
 ### Not only Tinder
 

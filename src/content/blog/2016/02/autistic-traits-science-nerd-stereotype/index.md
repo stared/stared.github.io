@@ -14,7 +14,7 @@ migdal_score: 1
 
 There is a stereotype of scientists and engineers being aloof, unaware of social conventions and perhaps even exhibiting autistic traits. Recent research show that STEM students are indeed more autistic than the general population.
 
-Sheldon Cooper from the Big Bang theory is a prime example of the nerdy scientist stereotype – along with Amy Farrah Fowler as a close runner-up. As you probably know, some of these behaviours are characteristic of Asperger syndrome — especially those related to literal-mindess, not picking up social cues, rigid self-imposed rules and idiosyncrasies.
+Sheldon Cooper from the Big Bang theory is a prime example of the nerdy scientist stereotype – along with Amy Farrah Fowler as a close runner-up. As you probably know, some of these behaviours are characteristic of Asperger syndrome — especially those related to literal-mindedness, not picking up social cues, rigid self-imposed rules and idiosyncrasies.
 
 As a matter of fact, science and technology are very specific human activities. It is not a world of intentions and wishes – it is based on explicit rules, repetitive patterns and cold logic. In these disciplines things work (or they don't) regardless of our social position or desires (vide the American physicist Richard Feynman's quotation: "Nature cannot be fooled").
 

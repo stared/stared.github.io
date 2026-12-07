@@ -36,15 +36,15 @@ Take another complex idea — quantum field theory. If you want to show the elec
 
 ![Mark Thomson, `[Particle Physics, Handout 4 : Electron-Positron Annihilation](https://www.hep.phy.cam.ac.uk/~thomson/partIIIparticles/handouts/Handout_4_2011.pdf)`](feynman_diagram.png)
 
-Cute, isn't it? But it is not an artistic impression. It is a graphical representation of the scattering amplitude, with each line being a propagator and each vertex — a point interaction.[ It directly translates to](https://www.southampton.ac.uk/~doug/ft1/ft115.pdf):
+Cute, isn't it? But it is not an artistic impression. It is a graphical representation of the scattering amplitude, with each line being a propagator and each vertex — a point interaction. [It directly translates to](https://www.southampton.ac.uk/~doug/ft1/ft115.pdf):
 
 ![](feynman_equation.png)
 
-I may be biased towards _"making things simpler"_ as I did with complex tensor operations in JavaScript, and visualized their results before it was cool (for[ Quantum Game with Photons](http://quantumgame.io/)). Yet, there is more to the Feynman diagrams analogy than using visual representations for formulae. In both quantum mechanics and deep learning, we do a lot of linear algebra with tensor structures. In fact, one may even use the[ Einstein summation convention in PyTorch](https://rockt.github.io/2018/04/30/einsum).
+I may be biased towards _"making things simpler"_ as I did with complex tensor operations in JavaScript, and visualized their results before it was cool (for [Quantum Game with Photons](http://quantumgame.io/)). Yet, there is more to the Feynman diagrams analogy than using visual representations for formulae. In both quantum mechanics and deep learning, we do a lot of linear algebra with tensor structures. In fact, one may even use the [Einstein summation convention in PyTorch](https://rockt.github.io/2018/04/30/einsum).
 
 ## Explaining neural network layers
 
-Before we jump into network architectures, let's focus on their building blocks — layers. For example, a[ Long Short-Term Memory](https://en.wikipedia.org/wiki/Long_short-term_memory) (LSTM) unit can be described with the following equation:
+Before we jump into network architectures, let's focus on their building blocks — layers. For example, a [Long Short-Term Memory](https://en.wikipedia.org/wiki/Long_short-term_memory) (LSTM) unit can be described with the following equation:
 
 ![](feynman_equation.png)
 
@@ -84,7 +84,7 @@ For example, in this Batch Normalization diagram, the emphasis is on the backwar
 
 You may get the impression that I argue for making deep learning papers more visually appealing. Well, it wouldn't hurt to make charts nicer. When I work with data exploration, I often pick [nicer color schemes](http://bl.ocks.org/aaizemberg/78bd3dade9593896a59d) just to make a more pleasant experience. My main point is to turn visualizations into a more effective means of communication.
 
-So, does nicer mean better? Not necessarily.[ The Line between Data Vis and Data Art](https://lisacharlotterost.github.io/2015/12/14/The-Line-between-Data-Vis-And-Data-Art/) by Lisa Charlotte Rost, which I found very insightful, explains the distinction.
+So, does nicer mean better? Not necessarily. [The Line between Data Vis and Data Art](https://lisacharlotterost.github.io/2015/12/14/The-Line-between-Data-Vis-And-Data-Art/) by Lisa Charlotte Rost, which I found very insightful, explains the distinction.
 
 ![Lisa Charlotte Rost, `[Meaning + Beauty in Data Vis and Data Art](https://lisacharlotterost.github.io/2015/12/19/Meaning-and-Beauty-in-Data-Vis/)` (2015)](data_vis_vs_data_art.png)
 
@@ -98,7 +98,7 @@ In another example, an animated multi-layer perceptron is focused on its aesthet
 
 ![Jesús Martínez-Blanco, `[Sinapsis](http://chumo.github.io/Sinapsis/)` (2016)](neural_network_animation.gif)
 
-To make it clear: data art has value on its own, as long as we don't confuse artistic value with educational value. If you like going this route, I encourage you to use 3D animations of impulses such as[ these sparks](https://codepen.io/towc/embed/wGjXGY) or that[ colorful brain](https://codepen.io/lindell/embed/pePwzM) — for an actual ConvNet.
+To make it clear: data art has value on its own, as long as we don't confuse artistic value with educational value. If you like going this route, I encourage you to use 3D animations of impulses such as [these sparks](https://codepen.io/towc/embed/wGjXGY) or that [colorful brain](https://codepen.io/lindell/embed/pePwzM) — for an actual ConvNet.
 
 Sometimes the trade-off is less clear. This one, is it data viz or data art?
 
@@ -180,9 +180,9 @@ Another interesting approach to the neural network module hierarchy:
 
 ## Automatic tools for neural network architecture visualization
 
-You can draw your network manually. Use[ Inkscape](https://inkscape.org/en/) (as Chris Olah did),[ TikZ](http://www.texample.net/tikz/examples/) (if you are a fan of LaTeX) or any other tool. The other one is to generate them automatically.
+You can draw your network manually. Use [Inkscape](https://inkscape.org/en/) (as Chris Olah did), [TikZ](http://www.texample.net/tikz/examples/) (if you are a fan of LaTeX) or any other tool. The other one is to generate them automatically.
 
-I hope that you are aware that you already interact with one visual representation — code (yes, a text is a visual representation!). For some projects, the code might suffice, especially if you work with a concise framework (such as[ Keras or PyTorch](https://deepsense.ai/keras-or-pytorch/)). For more convoluted (pun totally intended) architectures, diagrams add a lot of explanatory value.
+I hope that you are aware that you already interact with one visual representation — code (yes, a text is a visual representation!). For some projects, the code might suffice, especially if you work with a concise framework (such as [Keras or PyTorch](https://deepsense.ai/keras-or-pytorch/)). For more convoluted (pun totally intended) architectures, diagrams add a lot of explanatory value.
 
 ### TensorBoard: Graph
 
@@ -196,13 +196,13 @@ In my opinion, it does not.
 
 While this diagram shows the structure of computations, some things are long-winded (e.g. adding bias as a separate operation). Additionally, the most important parts are being masked: the core parameters of operations (e.g. convolution kernel size), and tensor sizes. Though, before going into criticising, I really encourage reading the accompanying paper:
 
-- K. Wongsuphasawat, D. Smilkov et al,[ Visualizing dataflow graphs of deep learning models in TensorFlow](http://idl.cs.washington.edu/files/2018-TensorFlowGraph-VAST.pdf), 2018
+- K. Wongsuphasawat, D. Smilkov et al, [Visualizing dataflow graphs of deep learning models in TensorFlow](http://idl.cs.washington.edu/files/2018-TensorFlowGraph-VAST.pdf), 2018
 
 This article provides insight into the many challenges of creating network diagrams bottom-up. Since we are allowed to use all TensorFlow operations, including auxiliary ones (such as initialization or logging), it is challenging to make a general, readable graph. If we don't assume much about what is important to the reader(e.g. that convolution kernel size may vary, but all operations are expected to have a bias), it is hard to make a general tool for turning any TensorFlow computation diagram into a useful (think: publication-ready) diagram.
 
 ### Keras
 
-Keras is a high-level deep learning framework and therefore has huge potential for beautiful visualizations. (Side note: if you want to use an interactive train graph for Jupyter Notebook, I wrote one:[ livelossplot](https://github.com/stared/livelossplot).) Yet, in my opinion, [its default visualizing option](https://keras.io/visualization) (using GraphViz) is not stellar:
+Keras is a high-level deep learning framework and therefore has huge potential for beautiful visualizations. (Side note: if you want to use an interactive train graph for Jupyter Notebook, I wrote one: [livelossplot](https://github.com/stared/livelossplot).) Yet, in my opinion, [its default visualizing option](https://keras.io/visualization) (using GraphViz) is not stellar:
 
 ![`[https://keras.io/visualization/](https://keras.io/visualization/)`](keras_visualization.png)
 
@@ -212,19 +212,19 @@ I tried to write another one, [keras-sequential-ascii](https://github.com/stared
 
 ![Piotr Migdał, `[Sequential model in Keras -> ASCII](https://github.com/stared/keras-sequential-ascii)` (2017)](keras_sequential_ascii.png)
 
-This structure works for small-sized sequential network architectures. I've found it useful for training and courses, such as[ Starting deep learning hands-on: image classification on CIFAR-10](https://deepsense.ai/deep-learning-hands-on-image-classification/). But not for anything more advanced (though, I was advised to use[ branching viz like from git log](https://stackoverflow.com/questions/1057564/pretty-git-branch-graphs)). And, apparently, I am not the only one who tried ASCII art for neural network viz:
+This structure works for small-sized sequential network architectures. I've found it useful for training and courses, such as [Starting deep learning hands-on: image classification on CIFAR-10](https://deepsense.ai/deep-learning-hands-on-image-classification/). But not for anything more advanced (though, I was advised to use [branching viz like from git log](https://stackoverflow.com/questions/1057564/pretty-git-branch-graphs)). And, apparently, I am not the only one who tried ASCII art for neural network viz:
 
 ![Brian Low, `[Keras models as ASCII diagrams](https://github.com/brianlow/keras_diagram)` (2016)](keras_ascii_brian_low.png)
 
-Though, I would say that the most aesthetically pleasing is one found in[ Keras.js](https://github.com/transcranial/keras-js) (an ambitious project bringing neural networks to the browser, with GPU support):
+Though, I would say that the most aesthetically pleasing is one found in [Keras.js](https://github.com/transcranial/keras-js) (an ambitious project bringing neural networks to the browser, with GPU support):
 
-![Leon Chen, `[SeqeezeNet v.1.1 from Keras.js Demo](https://transcranial.github.io/keras-js/#/squeezenet-v1.1)` (2018)](kerasjs_squeezenet.png)
+![Leon Chen, `[SqueezeNet v.1.1 from Keras.js Demo](https://transcranial.github.io/keras-js/#/squeezenet-v1.1)` (2018)](kerasjs_squeezenet.png)
 
-This project is no longer in active development, in favor of [TensorFlow.js](https://js.tensorflow.org/). Yet, as it is open-source and modular (using [Vue.js](https://vuejs.org/) framework), it may work as a starting ground for creating a standalone-viz. Ideally, one working in Jupyter Notebook or separate browser window, much alike[ displaCy for sentence decomposition](https://spacy.io/usage/visualizers#section-jupyter).
+This project is no longer in active development, in favor of [TensorFlow.js](https://js.tensorflow.org/). Yet, as it is open-source and modular (using [Vue.js](https://vuejs.org/) framework), it may work as a starting ground for creating a standalone-viz. Ideally, one working in Jupyter Notebook or separate browser window, much alike [displaCy for sentence decomposition](https://spacy.io/usage/visualizers#section-jupyter).
 
 ### Moniel
 
-Instead of turning a functional neural network into a graph, we can define an abstract structure. In[ Moniel](https://github.com/mlajtos/moniel) by Milan Lajtoš the best part is that we can define a hierarchical structure:
+Instead of turning a functional neural network into a graph, we can define an abstract structure. In [Moniel](https://github.com/mlajtos/moniel) by Milan Lajtoš the best part is that we can define a hierarchical structure:
 
 ![Milan Lajtoš, `[Moniel — Interactive Notation for Computational Graphs](https://github.com/mlajtos/moniel)` (2017)](moniel_visualization.png)
 
@@ -232,7 +232,7 @@ I like this hierarchical-structure approach. Moniel was an ambitious idea to cre
 
 ### Netscope
 
-I got inspired by[ Netscope CNN Analyzer](https://dgschwend.github.io/netscope/quickstart.html) by[ dgschwend](https://github.com/dgschwend) (based on a project by[ ethereon](https://github.com/ethereon)). It is a project with many forks, so by now a different one may be more up-to-date:
+I got inspired by [Netscope CNN Analyzer](https://dgschwend.github.io/netscope/quickstart.html) by [dgschwend](https://github.com/dgschwend) (based on a project by [ethereon](https://github.com/ethereon)). It is a project with many forks, so by now a different one may be more up-to-date:
 
 ![David Gschwend, Saumitro Dasgupta, `[SqueezeNet v.1. from Netscope CNN Analyzer ](https://dgschwend.github.io/netscope/#/preset/squeezenet_v11)`(2018)](netscope_squeezenet.png)
 
@@ -246,7 +246,7 @@ Another ambitious project: [Netron](https://github.com/lutzroeder/netron) by Lut
 
 It is a web app, with standalone versions. Ambitiously, it reads various formats
 
-> N*etron supports [ONNX](http://onnx.ai/) (`.onnx`, `.pb`), Keras (`.h5`, `.keras`), CoreML (`.mlmodel`) and TensorFlow Lite (`.tflite`). Netron has experimental support for Caffe (`.caffemodel`), Caffe2 (`predict_net.pb`), MXNet (`.model`, `-symbol.json`), TensorFlow.js (`model.json`, `.pb`) and TensorFlow (`.pb`, `.meta`).*
+> *Netron supports [ONNX](http://onnx.ai/) (`.onnx`, `.pb`), Keras (`.h5`, `.keras`), CoreML (`.mlmodel`) and TensorFlow Lite (`.tflite`). Netron has experimental support for Caffe (`.caffemodel`), Caffe2 (`predict_net.pb`), MXNet (`.model`, `-symbol.json`), TensorFlow.js (`model.json`, `.pb`) and TensorFlow (`.pb`, `.meta`).*
 
 It sounds awesome! Though, it is a bit more verbose than NetScope (with activation functions) and, most fundamentally, it lacks the hierarchical structure. But for a general visualization, it may be the best starting point.
 
@@ -292,6 +292,6 @@ If you find any neural network particularly inspiring, or confusing, share it in
 
 ## Afterwords
 
-This article is based on my talk "Simple diagrams of convoluted neural networks" ([abstract](https://pydata.org/berlin2018/schedule/presentation/30/),[ slides](https://www.dropbox.com/s/a7xako61ihuh82k/20180707_network_viz_pydata_berlin.pdf?dl=0)) from PyData Berlin 2018 (BTW: and I invite you to[ PyData Warsaw, 19–20 Nov 2018](https://pydata.org/warsaw2018/)). Typically I write on my blog[ p.migdal.pl](https://p.migdal.pl/). Now I give Medium a try, as it is easier to include images than with[ Jekyll](https://p.migdal.pl/2015/12/02/first-post.html).
+This article is based on my talk "Simple diagrams of convoluted neural networks" ([abstract](https://pydata.org/berlin2018/schedule/presentation/30/), [slides](https://www.dropbox.com/s/a7xako61ihuh82k/20180707_network_viz_pydata_berlin.pdf?dl=0)) from PyData Berlin 2018 (BTW: and I invite you to [PyData Warsaw, 19–20 Nov 2018](https://pydata.org/warsaw2018/)). Typically I write on my blog [p.migdal.pl](https://p.migdal.pl/). Now I give Medium a try, as it is easier to include images than with [Jekyll](https://p.migdal.pl/2015/12/02/first-post.html).
 
 I am grateful to [Ilja Sperling](https://medium.com/u/1631d8afa706) for fruitful conversations after the talk and to [Rafał Jakubanis](https://medium.com/u/72ff3f0101ef) and [Sarah Martin, CSC](https://medium.com/u/39462454f46a) for numerous remarks on the draft.
